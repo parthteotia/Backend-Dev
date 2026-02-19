@@ -20,10 +20,10 @@ const vowels = new Transform({
 
 
 
-const readstream = fs.createReadStream("./classroom/inputfile.txt")
+const readstream = fs.createReadStream("./lec3/inputfile.txt")
 
 // const writestream = fs.createWriteStream("./lec3/copiedfile.txt")
-const writestream = fs.createWriteStream("./classroom/uppercasefile.txt")
+const writestream = fs.createWriteStream("./lec3/uppercasefile.txt")
 
 
 //copyfile

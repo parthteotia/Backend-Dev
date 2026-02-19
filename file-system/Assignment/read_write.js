@@ -1,4 +1,4 @@
-const fs = require('fs');
+const fs = require("fs")
 
 // const readstream = fs.createReadStream("./lec3/inputfile.txt",{
 //     hyperMark: 64*1024
@@ -12,7 +12,7 @@ const fs = require('fs');
 //     console.log("data finished")
 // })
 
-const writestream = fs.createWriteStream("./classroom/writefile.txt",{
+const writestream = fs.createWriteStream("./lec3/writefile.txt",{
     flags:"a"
 })
 
